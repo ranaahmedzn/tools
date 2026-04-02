@@ -4,7 +4,7 @@
   "description": "A lightweight Node.js tool to convert and resize images.",
   "main": "image-converter-script-sharp.js",
   "scripts": {
-    "start": "node image-converter-script-sharp.js"
+    "start": "node init && node image-converter-script-sharp.js"
   },
   "dependencies": {
     "sharp": "^0.34.3"

@@ -4,7 +4,7 @@
   "description": "A lightweight Node.js tool to bulk rename images sequentially with a custom prefix.",
   "main": "image-renamer.js",
   "scripts": {
-    "start": "node image-renamer.js"
+    "start": "node init && node image-renamer.js"
   },
   "dependencies": {
     "sharp": "^0.33.2"
